@@ -1,6 +1,6 @@
 services:
   weather-redis:
-    image: redis:18
+    image: redis:latest
     container_name: weather-redis
     restart: always
     ports:
@@ -21,7 +21,7 @@ services:
       start_period: 5s
 
   weather-postgres:
-    image: postgres:latest
+    image: postgres:18
     container_name: weather-postgres
     restart: always
     environment:
